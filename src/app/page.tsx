@@ -1,0 +1,299 @@
+"use client"
+
+import { Phone } from "lucide-react";
+import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
+import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
+import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
+import TextAbout from '@/components/sections/about/TextAbout';
+import ProductCardFive from '@/components/sections/product/ProductCardFive';
+import FeatureCardNine from '@/components/sections/feature/FeatureCardNine';
+import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
+import FaqBase from '@/components/sections/faq/FaqBase';
+import ContactFaq from '@/components/sections/contact/ContactFaq';
+import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
+
+export default function LandingPage() {
+  return (
+    <ThemeProvider
+      defaultButtonVariant="elastic-effect"
+      defaultTextAnimation="background-highlight"
+      borderRadius="pill"
+      contentWidth="medium"
+      sizing="largeSizeMediumTitles"
+      background="plain"
+      cardStyle="layered-gradient"
+      primaryButtonStyle="neon-glow-border"
+      secondaryButtonStyle="glass"
+      headingFontWeight="normal"
+    >
+      <div id="nav" data-section="nav">
+        <NavbarLayoutFloatingInline
+          brandName="Batut"
+          navItems={[
+            {"name":"Products","id":"product"},
+            {"name":"About","id":"about"},
+            {"name":"FAQ","id":"faq"},
+            {"name":"Contact","id":"contact"}
+          ]}
+          button={{"text":"Shop Now","href":"#product"}}
+        />
+      </div>
+
+      <div id="hero" data-section="hero">
+        <HeroSplitKpi
+          title="Experience the Joy of Jumping"
+          description="Premium trampolines built for safety, durability, and endless fun for the whole family"
+          kpis={[
+            {"value":"10+","label":"Years of Excellence"},
+            {"value":"5000+","label":"Happy Families"},
+            {"value":"99.8%","label":"Quality Guarantee"}
+          ]}
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg"
+          imageAlt="Family enjoying trampoline"
+          imagePosition="right"
+          buttons={[
+            {"text":"Shop Trampolines","href":"#product"},
+            {"text":"Learn More","href":"#about"}
+          ]}
+        />
+      </div>
+
+      <div id="about" data-section="about">
+        <TextAbout
+          title="We craft the finest trampolines designed for endless joy, maximum safety, and lasting memories with your loved ones"
+          useInvertedBackground="noInvert"
+          buttons={[
+            {"text":"Shop Now","href":"#product"}
+          ]}
+        />
+      </div>
+
+      <div id="product" data-section="product">
+        <ProductCardFive
+          title="Our Trampoline Collection"
+          description="Choose from our selection of premium trampolines for every need and budget"
+          products={[
+            {
+              "id":"1",
+              "imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg",
+              "imageAlt":"Family trampoline",
+              "button":{"text":"Add to Cart","href":"#contact"}
+            },
+            {
+              "id":"2",
+              "imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/gallery/uploaded-1766137145255-i5mln4iu.jpg",
+              "imageAlt":"Professional trampoline",
+              "button":{"text":"Add to Cart","href":"#contact"}
+            },
+            {
+              "id":"3",
+              "imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg",
+              "imageAlt":"Mini trampoline",
+              "button":{"text":"Add to Cart","href":"#contact"}
+            }
+          ]}
+          gridVariant="uniform-all-items-equal"
+          animationType="slide-up"
+          containerStyle="default"
+          textboxLayout="default"
+          useInvertedBackground="noInvert"
+        />
+      </div>
+
+      <div id="features" data-section="features">
+        <FeatureCardNine
+          title="Why Choose Batut"
+          description="Experience the difference quality and safety make"
+          features={[
+            {
+              "id":1,
+              "title":"Safety First",
+              "description":"All our trampolines feature reinforced safety nets, padded edges, and weather-resistant materials to protect your family",
+              "phoneOne":{"imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg"},
+              "phoneTwo":{"imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg"}
+            },
+            {
+              "id":2,
+              "title":"Premium Quality",
+              "description":"Built with highest-grade materials and rigorous testing to ensure durability and performance for years to come",
+              "phoneOne":{"imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg"},
+              "phoneTwo":{"imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg"}
+            },
+            {
+              "id":3,
+              "title":"Warranty Protection",
+              "description":"Every purchase includes comprehensive warranty coverage and dedicated customer support for peace of mind",
+              "phoneOne":{"imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg"},
+              "phoneTwo":{"imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg"}
+            }
+          ]}
+          showStepNumbers={true}
+          textboxLayout="default"
+          useInvertedBackground="noInvert"
+        />
+      </div>
+
+      <div id="testimonials" data-section="testimonials">
+        <TestimonialCardThirteen
+          title="What Our Customers Say"
+          description="Join thousands of families enjoying safe, quality trampolines"
+          testimonials={[
+            {
+              "id":"1",
+              "name":"Sarah Johnson",
+              "handle":"@sarahfamily",
+              "testimonial":"The best investment for our backyard! Kids love it and we feel completely safe with all the safety features. Highly recommend!",
+              "rating":5,
+              "imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/gallery/uploaded-1766140581190-ft9jvi9y.jpg"
+            },
+            {
+              "id":"2",
+              "name":"Michael Chen",
+              "handle":"@mikec",
+              "testimonial":"Excellent quality and amazing customer service. The trampoline arrived in perfect condition and setup was easy.",
+              "rating":5,
+              "imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/gallery/uploaded-1766140581190-ft9jvi9y.jpg"
+            },
+            {
+              "id":"3",
+              "name":"Emily Rodriguez",
+              "handle":"@emilyactive",
+              "testimonial":"Worth every penny. Sturdy, safe, and the kids use it every single day. Best purchase ever!",
+              "rating":5,
+              "imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/gallery/uploaded-1766140581190-ft9jvi9y.jpg"
+            },
+            {
+              "id":"4",
+              "name":"David Thompson",
+              "handle":"@dthompson",
+              "testimonial":"Outstanding product. The warranty and support team made me feel confident in my purchase. Will buy again!",
+              "rating":5,
+              "imageSrc":"https://webuild-dev.s3.eu-north-1.amazonaws.com/gallery/uploaded-1766137145255-i5mln4iu.jpg"
+            }
+          ]}
+          showRating={true}
+          animationType="slide-up"
+          containerStyle="default"
+          textboxLayout="default"
+          useInvertedBackground="noInvert"
+        />
+      </div>
+
+      <div id="faq" data-section="faq">
+        <FaqBase
+          title="Frequently Asked Questions"
+          description="Find answers to common questions about our trampolines"
+          faqs={[
+            {
+              "id":"1",
+              "title":"What age is suitable for trampolines?",
+              "content":"Our trampolines are suitable for children ages 5 and up with adult supervision. We offer different sizes for different age groups. Always follow safety guidelines and use proper supervision."
+            },
+            {
+              "id":"2",
+              "title":"What warranty coverage do you provide?",
+              "content":"All Batut trampolines come with a 10-year frame warranty, 5-year mat warranty, and 2-year safety net warranty. We stand behind our products and offer comprehensive protection."
+            },
+            {
+              "id":"3",
+              "title":"How long does installation take?",
+              "content":"Most of our trampolines can be assembled in 2-4 hours with two people. We provide detailed instructions and video guides. Professional installation is also available."
+            },
+            {
+              "id":"4",
+              "title":"Are your trampolines weatherproof?",
+              "content":"Yes, all our materials are weather-resistant. However, we recommend using a protective cover during harsh weather or off-season storage to extend the life of your trampoline."
+            },
+            {
+              "id":"5",
+              "title":"Do you offer delivery and setup?",
+              "content":"Yes! We offer nationwide delivery and professional setup services. Choose your delivery option at checkout to have your trampoline installed by our expert team."
+            },
+            {
+              "id":"6",
+              "title":"What is your return policy?",
+              "content":"We offer a 30-day satisfaction guarantee. If you're not completely happy with your purchase, we'll arrange a return or exchange at no extra cost."
+            }
+          ]}
+          textboxLayout="default"
+          useInvertedBackground="noInvert"
+          animationType="smooth"
+        />
+      </div>
+
+      <div id="contact" data-section="contact">
+        <ContactFaq
+          ctaTitle="Get Started Today"
+          ctaDescription="Ready to bring joy to your family? Contact us for orders, questions, or custom solutions"
+          ctaButton={{"text":"Contact Us","href":"mailto:info@batut.com"}}
+          ctaIcon={Phone}
+          faqs={[
+            {
+              "id":"1",
+              "title":"How do I place an order?",
+              "content":"Browse our product collection, select your trampoline, and add to cart. Our checkout process is secure and simple. You can pay by credit card, debit, or bank transfer."
+            },
+            {
+              "id":"2",
+              "title":"What payment methods do you accept?",
+              "content":"We accept all major credit cards, PayPal, and bank transfers. All transactions are encrypted and secure for your protection."
+            },
+            {
+              "id":"3",
+              "title":"Do you have a showroom?",
+              "content":"Yes! Visit our showroom located at 123 Recreation Avenue to see our trampolines in person. Open Monday-Saturday 10am-6pm."
+            },
+            {
+              "id":"4",
+              "title":"How long is the delivery?",
+              "content":"Standard delivery takes 5-7 business days. Express delivery is available for 2-3 business days. Track your order in real-time after shipment."
+            }
+          ]}
+          useInvertedBackground="noInvert"
+          animationType="slide-up"
+        />
+      </div>
+
+      <div id="footer" data-section="footer">
+        <FooterBaseCard
+          logoText="Batut"
+          columns={[
+            {
+              "title":"Products",
+              "items":[
+                {"label":"Family Trampolines","href":"#product"},
+                {"label":"Professional Models","href":"#product"},
+                {"label":"Accessories","href":"#product"}
+              ]
+            },
+            {
+              "title":"Company",
+              "items":[
+                {"label":"About Us","href":"#about"},
+                {"label":"Contact","href":"#contact"},
+                {"label":"FAQ","href":"#faq"}
+              ]
+            },
+            {
+              "title":"Support",
+              "items":[
+                {"label":"Warranty","href":"#faq"},
+                {"label":"Installation Guide","href":"#faq"},
+                {"label":"Safety Tips","href":"#faq"}
+              ]
+            },
+            {
+              "title":"Legal",
+              "items":[
+                {"label":"Privacy Policy","href":"/"},
+                {"label":"Terms of Service","href":"/"},
+                {"label":"Return Policy","href":"/"}
+              ]
+            }
+          ]}
+          copyrightText="© 2025 Batut Store. All rights reserved. Quality trampolines for happy families."
+        />
+      </div>
+    </ThemeProvider>
+  );
+}
