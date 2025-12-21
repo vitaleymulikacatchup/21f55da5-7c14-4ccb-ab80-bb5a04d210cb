@@ -1,6 +1,6 @@
-"use client"
+"use client";
 
-import { Phone, Linkedin } from "lucide-react";
+import { Phone, Linkedin, Users } from "lucide-react";
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
@@ -12,6 +12,7 @@ import FaqBase from '@/components/sections/faq/FaqBase';
 import ContactFaq from '@/components/sections/contact/ContactFaq';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
 import ContactForm from '@/components/form/ContactForm';
+import MetricCardThree from '@/components/sections/metrics/MetricCardThree';
 
 export default function LandingPage() {
   return (
@@ -56,6 +57,21 @@ export default function LandingPage() {
             {"text":"Shop Trampolines","href":"#product"},
             {"text":"Learn More","href":"#about"}
           ]}
+        />
+      </div>
+
+      <div id="team" data-section="team">
+        <MetricCardThree
+          title="Our team"
+          description="more 3000+ people"
+          metrics={[
+            {"id":"1","icon":Users,"title":"Team Members","value":"3000+"}
+          ]}
+          gridVariant="uniform-all-items-equal"
+          animationType="slide-up"
+          containerStyle="default"
+          textboxLayout="default"
+          useInvertedBackground="noInvert"
         />
       </div>
 
