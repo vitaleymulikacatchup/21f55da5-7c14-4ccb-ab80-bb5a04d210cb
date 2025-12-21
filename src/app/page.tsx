@@ -1,6 +1,6 @@
 "use client"
 
-import { Phone } from "lucide-react";
+import { Phone, Linkedin } from "lucide-react";
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
@@ -192,6 +192,49 @@ export default function LandingPage() {
           textboxLayout="default"
           useInvertedBackground="noInvert"
         />
+      </div>
+
+      <div id="seo-experts" data-section="seo-experts" className="py-20 px-8 md:px-20">
+        <div className="w-full max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">Meet Our SEO Experts</h2>
+            <p className="text-lg opacity-75">Industry-leading professionals driving our growth</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div className="flex flex-col items-center text-center p-8 rounded-lg border border-opacity-20 border-current hover:shadow-lg transition-shadow">
+              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center mb-6">
+                <span className="text-white text-2xl font-bold">AG</span>
+              </div>
+              <h3 className="text-2xl font-bold mb-2">Albert Geen</h3>
+              <p className="text-base opacity-75 mb-6">SEO Strategy & Digital Marketing Expert</p>
+              <a
+                href="https://www.linkedin.com/in/albertgeen"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-blue-600 text-white hover:bg-blue-700 transition-colors font-medium"
+              >
+                <Linkedin size={18} />
+                Connect on LinkedIn
+              </a>
+            </div>
+            <div className="flex flex-col items-center text-center p-8 rounded-lg border border-opacity-20 border-current hover:shadow-lg transition-shadow">
+              <div className="w-24 h-24 rounded-full bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center mb-6">
+                <span className="text-white text-2xl font-bold">KL</span>
+              </div>
+              <h3 className="text-2xl font-bold mb-2">Kino Loren</h3>
+              <p className="text-base opacity-75 mb-6">Technical SEO & Analytics Specialist</p>
+              <a
+                href="https://www.linkedin.com/in/kinoloren"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-purple-600 text-white hover:bg-purple-700 transition-colors font-medium"
+              >
+                <Linkedin size={18} />
+                Connect on LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div id="faq" data-section="faq">
