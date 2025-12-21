@@ -11,6 +11,7 @@ import TestimonialCardThirteen from '@/components/sections/testimonial/Testimoni
 import FaqBase from '@/components/sections/faq/FaqBase';
 import ContactFaq from '@/components/sections/contact/ContactFaq';
 import FooterBaseCard from '@/components/sections/footer/FooterBaseCard';
+import ContactForm from '@/components/form/ContactForm';
 
 export default function LandingPage() {
   return (
@@ -96,6 +97,20 @@ export default function LandingPage() {
           animationType="slide-up"
           containerStyle="default"
           textboxLayout="default"
+          useInvertedBackground="noInvert"
+        />
+      </div>
+
+      <div id="social-proof" data-section="social-proof">
+        <ContactForm
+          title="5000+ people with us"
+          description="Join thousands of families enjoying premium trampolines. Get special offers and updates."
+          tag="Join Our Community"
+          inputPlaceholder="Enter your email"
+          buttonText="Continue"
+          termsText="We respect your privacy. Unsubscribe at any time."
+          centered={true}
+          onSubmit={(email) => console.log('Email submitted:', email)}
           useInvertedBackground="noInvert"
         />
       </div>
