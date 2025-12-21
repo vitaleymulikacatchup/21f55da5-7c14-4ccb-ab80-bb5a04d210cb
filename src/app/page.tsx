@@ -49,7 +49,7 @@ export default function LandingPage() {
             {"value":"5000+","label":"Happy Families"},
             {"value":"99.8%","label":"Quality Guarantee"}
           ]}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/gallery/uploaded-1766348568563-sa76rlx5.jpg"
           imageAlt="Family enjoying trampoline"
           imagePosition="right"
           buttons={[
