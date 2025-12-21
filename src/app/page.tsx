@@ -41,7 +41,7 @@ export default function LandingPage() {
         />
       </div>
 
-      <div id="hero" data-section="hero">
+      <div id="hero" data-section="hero" className="relative">
         <HeroSplitKpi
           title="Experience the Joy of Jumping"
           description="Premium trampolines built for safety, durability, and endless fun for the whole family"
@@ -58,6 +58,16 @@ export default function LandingPage() {
             {"text":"Learn More","href":"#about"}
           ]}
         />
+        <div className="absolute bottom-12 left-1/2 transform -translate-x-1/2 z-50 flex items-center gap-3 px-5 py-3 bg-[var(--card)] text-[var(--foreground)] rounded-full shadow-xl border border-[var(--border)] backdrop-blur-md animate-in fade-in zoom-in duration-300 pointer-events-auto">
+          <div className="flex -space-x-2">
+            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-white text-xs font-bold border-2 border-[var(--card)]" title="User 1">A</div>
+            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center text-white text-xs font-bold border-2 border-[var(--card)]" title="User 2">B</div>
+            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-pink-400 to-pink-600 flex items-center justify-center text-white text-xs font-bold border-2 border-[var(--card)]" title="User 3">C</div>
+            <div className="w-8 h-8 rounded-full bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center text-white text-xs font-bold border-2 border-[var(--card)]" title="User 4">D</div>
+          </div>
+          <span className="font-semibold text-sm">1000+ Happy Clients</span>
+          <button className="ml-2 px-3 py-1 bg-[var(--primary-cta)] text-[var(--secondary-cta)] rounded-full text-xs font-semibold hover:opacity-90 transition-opacity whitespace-nowrap">Join Us</button>
+        </div>
       </div>
 
       <div id="team" data-section="team">
